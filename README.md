@@ -4,6 +4,11 @@ Please run setup.m to start.
 - Download Pulseq sequence programming environment (https://pulseq.github.io/) and add the matlab path.
 - Run 01_gen_Pulse_Seq/3T/write_MIMOSA_1iso.m to generate Pulseq sequence file for 3T scan.
 - Run 01_gen_Pulse_Seq/7T/write_MIMOSA_750um_iso_R4.m to generate Pulseq sequence file for 7T scan.
+
+- #### Sequnece Updates
+- Added an alternative sequence version with extended T2-preparation RF pulses (*_T2prep4p8ms) to reduce the peak RF amplitude and accommodate MRI scanners with limited RF transmit voltage.
+
+
 ## Reconstrcution
 The baseline zero-shot reconstrcution code is forked from https://github.com/byaman14/ZS-SSL & https://github.com/yohan-jun/Zero-DeepSub
 ### Installation
