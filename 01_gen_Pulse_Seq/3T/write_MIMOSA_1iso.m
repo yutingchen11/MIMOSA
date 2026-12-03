@@ -386,7 +386,7 @@ disp(['Undersampling Rate = :',num2str(1./mean(mask_acq(:))) '; Rnet = ',num2str
 disp(['TA = ',num2str(6.03*nTR/60)])
 %% save
 
-seq.write(['MIMOSA_1iso_R',num2ste(round(Acc,0)),'_calib.seq']);
+seq.write(['MIMOSA_1iso_R',num2str(round(Acc,0)),'_calib.seq']);
 
 
 %--------------------------------------------------------------------------
